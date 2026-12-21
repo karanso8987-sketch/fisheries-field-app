@@ -1,0 +1,1 @@
+{"name": "어업단속 현장지원", "short_name": "어업단속", "start_url": "./", "scope": "./", "display": "standalone", "lang": "ko", "background_color": "#ffffff", "theme_color": "#ffffff", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
