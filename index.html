@@ -17058,6 +17058,7 @@ function renderMore(){
    ['현장 도구',[['tool="map"','내 위치 지도','해도, 금지구역, 어장',TOOLS.map[2]],['tool="sea"','날씨·물때','바람, 파고, 만조 시각',TOOLS.sea[2]],['tool="size"','체장 재는 법','어종마다 재는 곳',TOOLS.size[2]],['tool="lang"','외국어 안내 문구','중국어, 베트남어, 인도네시아어',TOOLS.lang[2]]]],
    ['참고자료',[['gear="1"','주요 연근해어법','어법별 정의, 주요 어종, 조업시기',NI.gear],['notes="1"','해역 주석 (주1~주17)','별표 7 금지구역이 어디인지 확인',NI.notes],['tool="perf"','활용 성과','시간 비교, 단속 실적, 성과 요약서',TOOLS.perf[2]]]]];
   $('#v-more').innerHTML=G.map(([h,l])=>`<div class="grp-h gh">${h}</div><div class="rows">${l.map(m=>`<button class="row mr" data-${m[0]}>${nsv(m[3],'mi')}<div class="m"><div class="t">${m[1]}</div><div class="d">${m[2]}</div></div><div class="r">${CH}</div></button>`).join('')}</div>`).join('')
+   +`<div class="grp-h gh">직원 게시판 (시험판)</div><div class="rows"><a class="row mr" id="bdl" style="text-decoration:none;color:inherit" href="${location.protocol.startsWith('http')?'board/':'https://karanso8987-sketch.github.io/fisheries-field-app/board/'}">${nsv('<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12.500h5"/>','mi')}<div class="m"><div class="t">공지, 질문·답변, 앱 오류 제보</div><div class="d">초대코드와 인터넷 연결이 필요합니다</div></div><div class="r">${CH}</div></a></div>`
    +`<div class="foot">${esc(DATA.ver)} · ${esc(DATA.asof)} 업데이트<br>현장 참고자료입니다. 처분 전에는 국가법령정보센터의 현행 원문을 확인하십시오.</div>`;
 }
 /* 하단 메뉴를 누르면 그 메뉴의 처음으로, 홈·더보기에서 열면 뒤로 가기로 돌아올 수 있게 */
