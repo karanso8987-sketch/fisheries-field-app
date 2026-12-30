@@ -15434,7 +15434,7 @@ if(m&&m.addEventListener)m.addEventListener('change',function(){var s=null;try{s
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="어업단속">
-<style>.nb{position:absolute;top:5px;left:calc(50% + 5px);min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:#c8481a;color:#fff;font:700 11px/18px sans-serif;text-align:center;text-decoration:none}.nb[hidden]{display:none}</style>
+<style>.mk{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);word-break:keep-all}.mk b{color:var(--tx);font-size:14px}.nb{position:absolute;top:5px;left:calc(50% + 5px);min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:#c8481a;color:#fff;font:700 11px/18px sans-serif;text-align:center;text-decoration:none}.nb[hidden]{display:none}</style>
 </head>
 <body>
 <div class="app">
@@ -17060,7 +17060,7 @@ function renderMore(){
    ['현장 도구',[['tool="map"','내 위치 지도','해도, 금지구역, 어장',TOOLS.map[2]],['tool="sea"','날씨·물때','바람, 파고, 만조 시각',TOOLS.sea[2]],['tool="size"','체장 재는 법','어종마다 재는 곳',TOOLS.size[2]],['tool="lang"','외국어 안내 문구','중국어, 베트남어, 인도네시아어',TOOLS.lang[2]]]],
    ['참고자료',[['gear="1"','주요 연근해어법','어법별 정의, 주요 어종, 조업시기',NI.gear],['notes="1"','해역 주석 (주1~주17)','별표 7 금지구역이 어디인지 확인',NI.notes],['tool="perf"','활용 성과','시간 비교, 단속 실적, 성과 요약서',TOOLS.perf[2]]]]];
   $('#v-more').innerHTML=G.map(([h,l])=>`<div class="grp-h gh">${h}</div><div class="rows">${l.map(m=>`<button class="row mr" data-${m[0]}>${nsv(m[3],'mi')}<div class="m"><div class="t">${m[1]}</div><div class="d">${m[2]}</div></div><div class="r">${CH}</div></button>`).join('')}</div>`).join('')
-   +`<div class="foot">${esc(DATA.ver)} · ${esc(DATA.asof)} 업데이트<br>현장 참고자료입니다. 처분 전에는 국가법령정보센터의 현행 원문을 확인하십시오.</div>`;
+   +`<div class="foot">${esc(DATA.ver)} · ${esc(DATA.asof)} 업데이트<br>현장 참고자료입니다. 처분 전에는 국가법령정보센터의 현행 원문을 확인하십시오.<div class="mk"><b>기획·제작 문진영</b><br>법령 원문과 해도·어장·기상 자료는 각 제공 기관의 자료입니다.</div></div>`;
 }
 /* 하단 메뉴를 누르면 그 메뉴의 처음으로, 홈·더보기에서 열면 뒤로 가기로 돌아올 수 있게 */
 function openTab(k,push){ if(push) leave(); openBiz=null; gearOn=false; notesOn=false; tool=null; bizQ=''; if(k==='biz'&&!push) cat='전체'; lv=''; if(!push||k==='biz') root=k; renderBiz(); if(k==='law'){ tab='law'; renderLaw(); } if(k==='season'){ seaQ=''; renderSeason(); } go(k); mark(!!push); }
